@@ -11,6 +11,8 @@ export const State = {
 
     enableChat: false,
 
+    noKillCooldown: false,
+
     unlockCosmetics: false,
     noPenalties: false,
     disableAnalytics: false,

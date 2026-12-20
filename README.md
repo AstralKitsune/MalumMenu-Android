@@ -29,6 +29,7 @@
 <img src="https://github.com/user-attachments/assets/d0db15eb-daed-474e-a27b-2eb7b5395dd1" alt="Preview">
 
 ### Movement
+
 - NoClip
 - Speedhack
 
@@ -56,6 +57,7 @@
 
 ### Host
 
+- No Kill Cooldown
 - Force Start Game
 - Skip Meeting
 

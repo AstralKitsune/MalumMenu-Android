@@ -42,6 +42,7 @@
 
             "enable_chat": "Enable Chat",
 
+            "no_kill_cooldown": "No Kill Cooldown",
             "force_start_game": "Force Start Game",
             "skip_meeting": "Skip Meeting",
 
