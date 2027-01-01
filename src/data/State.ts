@@ -15,7 +15,6 @@ export const State = {
 
     unlockCosmetics: false,
     noPenalties: false,
-    disableAnalytics: false,
     uwuifyMode: false,
     keyboardMode: false
 };

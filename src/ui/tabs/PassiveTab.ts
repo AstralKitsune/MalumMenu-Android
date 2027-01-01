@@ -35,12 +35,6 @@ export class PassiveTab {
         );
 
         add(
-            layout.toggle(I18n.t("menu.functions.disable_analytics"), (state: boolean) => {
-                State.disableAnalytics = state;
-            })
-        );
-
-        add(
             layout.toggle(
                 I18n.t("menu.functions.uwuify"),
                 UnityUtils.run((state: boolean) => {
